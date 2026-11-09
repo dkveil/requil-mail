@@ -8,14 +8,12 @@ vi.mock('resend', () => {
 	const mockList = vi.fn();
 
 	return {
-		Resend: vi.fn().mockImplementation(() => ({
-			emails: {
-				send: mockSend,
-			},
-			apiKeys: {
-				list: mockList,
-			},
-		})),
+		Resend: vi.fn().mockImplementation(
+			class {
+				emails = { send: mockSend };
+				apiKeys = { list: mockList };
+			}
+		),
 	};
 });
 
