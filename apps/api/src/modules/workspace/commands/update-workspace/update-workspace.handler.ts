@@ -45,7 +45,7 @@ export default function updateWorkspaceHandler({
 			userId
 		);
 
-		if (!workspaceWithRole || workspaceWithRole.role !== 'owner') {
+		if (workspaceWithRole?.role !== 'owner') {
 			throw new WorkspaceAuthorizationError(
 				'Owner role required to update workspace',
 				{ workspaceId: workspace.id, userRole: workspaceWithRole?.role }

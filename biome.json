@@ -1,5 +1,5 @@
 {
-	"$schema": "https://biomejs.dev/schemas/2.3.3/schema.json",
+	"$schema": "https://biomejs.dev/schemas/2.6.5/schema.json",
 	"assist": {
 		"enabled": true,
 		"actions": {
@@ -29,6 +29,9 @@
 			"!**/.turbo",
 			"!**/.build",
 			"!**/coverage",
+			"!**/*.md",
+			"!**/*.yml",
+			"!**/*.svg",
 			"!**/playwright-report",
 			"!apps/api/src/modules/example",
 			"turbo.json"
@@ -155,7 +158,7 @@
 				"useValidForDirection": "error"
 			},
 			"nursery": {
-				"recommended": true
+				"preset": "recommended"
 			},
 			"performance": {
 				"noAccumulatingSpread": "error",
@@ -163,18 +166,18 @@
 				"noDelete": "error",
 				"useTopLevelRegex": "error"
 			},
-			"recommended": true,
+			"preset": "recommended",
 			"security": {
 				"noDangerouslySetInnerHtml": "warn",
 				"noGlobalEval": "error",
-				"recommended": true
+				"preset": "recommended"
 			},
 			"style": {
 				"noInferrableTypes": "error",
 				"noNamespace": "error",
 				"noParameterAssign": "error",
 				"noUselessElse": "error",
-				"recommended": true,
+				"preset": "recommended",
 				"useCollapsedElseIf": "error",
 				"useConsistentArrayType": "error",
 				"useDefaultParameterLast": "error",
@@ -218,7 +221,7 @@
 				"noShadowRestrictedNames": "error",
 				"noSparseArray": "error",
 				"noUnsafeNegation": "error",
-				"recommended": true,
+				"preset": "recommended",
 				"noUnknownAtRules": "off"
 			}
 		}
