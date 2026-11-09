@@ -4,7 +4,7 @@ import type {
 	Pagination,
 } from '@requil/types/api';
 
-export type { PaginatedQueryParams, Pagination, Paginated };
+export type { Paginated, PaginatedQueryParams, Pagination };
 
 export type OrderBy = {
 	field: string;

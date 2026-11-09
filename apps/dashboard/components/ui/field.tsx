@@ -73,4 +73,4 @@ const FieldSeparator = React.forwardRef<
 ));
 FieldSeparator.displayName = 'FieldSeparator';
 
-export { FieldGroup, Field, FieldLabel, FieldDescription, FieldSeparator };
+export { Field, FieldDescription, FieldGroup, FieldLabel, FieldSeparator };
