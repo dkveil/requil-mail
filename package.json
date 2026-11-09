@@ -39,7 +39,7 @@
 		"@commitlint/cli": "^21.2.4",
 		"@commitlint/config-conventional": "^21.2.4",
 		"lefthook": "^1.13.6",
-		"tsup": "^8.5.1",
+		"tsup": "^9.0.0",
 		"turbo": "^2.11.10",
 		"typescript": "5.9.3"
 	},
