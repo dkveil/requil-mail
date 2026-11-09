@@ -39,3 +39,4 @@ yarn-error.log*
 
 # Lefthook local config
 .lefthook-local.yml
+package-lock.json
