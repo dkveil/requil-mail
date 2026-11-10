@@ -3,13 +3,13 @@
 	"extends": "@tsconfig/node22/tsconfig.json",
 	"compilerOptions": {
 		"module": "CommonJS",
-		"moduleResolution": "Node",
+		"moduleResolution": "Bundler",
 		"outDir": "dist",
 		"rootDir": "src",
 		"declaration": true,
 		"declarationMap": true,
 		"sourceMap": true,
-		"baseUrl": ".",
+		"types": ["node"],
 		"paths": {
 			"@requil/types": ["../../types/dist/index.d.ts"],
 			"@requil/types/*": [

@@ -1,7 +1,6 @@
 {
 	"extends": "@requil/config/typescript/base.json",
 	"compilerOptions": {
-		"baseUrl": ".",
 		"paths": {
 			"@/*": ["./src/*"]
 		},
